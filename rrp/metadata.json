@@ -1,0 +1,8 @@
+{
+  "name": "Remix: RRP",
+  "description": "Website e-commerce toko baju modern dengan transaksi WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
